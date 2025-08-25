@@ -7,6 +7,7 @@ import org.slf4j.MDC;
 import java.io.IOException;
 import java.util.UUID;
 
+@SuppressWarnings("unused")
 public class CorrelationIdFilter implements Filter {
 
     private static final String CORRELATION_ID = "correlationId";

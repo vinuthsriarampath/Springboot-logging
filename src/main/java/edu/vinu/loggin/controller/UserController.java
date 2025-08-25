@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 @Slf4j
 @RestController
 @RequestMapping("/api")
+@SuppressWarnings("unused")
 public class UserController {
     @GetMapping("/users/{id}")
     public String getUser(@PathVariable String id) {
